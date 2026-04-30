@@ -1,0 +1,6 @@
+@MsisdnSearchApi_HostAddress = http://localhost:5192
+
+GET {{MsisdnSearchApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
